@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日久综合_日久综合服务平台_日久综合生活方案</title>
+<meta name="description" content="日久综合：一站式综合生活服务平台，提供家庭维修、日用采购、居家保洁与社区综合服务，覆盖全国多个城市，让日常更省心。">
+<meta name="keywords" content="日久综合,日久综合服务,综合生活服务,居家维修,日用采购">
+<meta name="theme-color" content="#1f5f5b">
+<link rel="canonical" href="https://www.rijiuzonghe.com/">
+<meta property="og:title" content="日久综合_日久综合服务平台_日久综合生活方案">
+<meta property="og:description" content="日久综合：一站式综合生活服务平台，提供家庭维修、日用采购、居家保洁与社区综合服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "日久综合",
+  "url": "https://www.rijiuzonghe.com/",
+  "description": "日久综合是面向城市家庭与社区的综合生活服务平台，提供维修、采购、保洁、收纳与上门综合服务。",
+  "foundingDate": "2013",
+  "areaServed": "中国",
+  "sameAs": ["https://www.rijiuzonghe.com/about", "https://www.rijiuzonghe.com/service"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日久综合",
+  "url": "https://www.rijiuzonghe.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.rijiuzonghe.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-2:#2f8f86;
+  --brand-soft:#e6f2f0;
+  --accent:#d98a3a;
+  --ink:#15211f;
+  --muted:#5c6b68;
+  --line:#d8e3e1;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,33,31,.08);
+  --shadow-hover:0 18px 40px rgba(21,33,31,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.1vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.9rem,4.2vw,3.1rem);}
+h2{font-size:clamp(1.45rem,2.8vw,2.1rem);}
+h3{font-size:clamp(1.08rem,1.7vw,1.3rem);}
+p{margin:0 0 1em;color:var(--muted);}
+.section{padding:clamp(3rem,6vw,5.5rem) 0;}
+.section-head{max-width:760px;margin-bottom:2.2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand-2);
+  text-transform:uppercase;margin-bottom:.7rem;font-weight:700;
+}
+.section-head p{font-size:1.02rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(247,250,249,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--brand);letter-spacing:.02em;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--ink);font-size:.95rem;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+.site-nav a{
+  padding:.42rem .78rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--brand-soft);color:var(--brand);font-weight:600;}
+.nav-cta{
+  background:var(--brand);color:#fff !important;font-weight:600;padding:.5rem 1.1rem !important;
+}
+.nav-cta:hover{background:var(--brand-2);color:#fff !important;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(47,143,134,.20),transparent 65%),
+    radial-gradient(700px 380px at 8% 85%,rgba(217,138,58,.16),transparent 62%),
+    linear-gradient(160deg,#f2f8f7,#e9f2f1 60%,#f7faf9);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero h1 span{color:var(--brand-2);}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.16rem);color:#41504d;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:700;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,95,91,.28);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.1;}
+.hero-stats div span{font-size:.86rem;color:var(--muted);}
+.hero-media{position:relative;}
+.hero-media figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-12px;background:var(--card);border-radius:14px;
+  padding:.75rem 1.1rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.86rem;font-weight:600;color:var(--ink);
+}
+.hero-badge i{width:10px;height:10px;border-radius:50%;background:var(--accent);display:block;}
+
+/* search */
+.search-bar{
+  display:flex;gap:.5rem;background:var(--card);border:1px solid var(--line);
+  padding:.45rem;border-radius:999px;box-shadow:var(--shadow);max-width:560px;margin-top:1.6rem;
+}
+.search-bar input{
+  flex:1;border:0;outline:0;padding:.55rem .9rem;font-size:.98rem;background:transparent;color:var(--ink);
+}
+.search-bar button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.55rem 1.2rem;font-weight:700;
+}
+.search-bar button:hover{background:var(--brand-2);}
+.search-hint{font-size:.85rem;color:var(--brand-2);margin-top:.6rem;min-height:1.2em;font-weight:600;}
+
+/* cards */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfded9;}
+.card h3{margin-bottom:.5rem;}
+.card p{font-size:.94rem;margin-bottom:0;}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:1rem;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:1.05rem;
+}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--accent);
+  background:#fdf1e4;border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;align-self:flex-start;
+}
+
+/* service list */
+.filter-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.service-card{position:relative;overflow:hidden;}
+.service-card figure{margin:-1.5rem -1.5rem 1rem;aspect-ratio:16/9;overflow:hidden;background:#eef4f3;}
+.service-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.service-card:hover figure img{transform:scale(1.06);}
+.service-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;font-size:.85rem;color:var(--muted);}
+.price{font-weight:800;color:var(--brand);font-size:1.02rem;}
+
+/* article / news */
+.news-list{display:grid;gap:1.2rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.news-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.news-item .meta{font-size:.82rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.4rem;}
+.news-item h3{margin-bottom:.4rem;}
+.news-item .actions{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.liked{background:#fdeceb;border-color:#f2b8b5;color:#c94b45;}
+.mini-btn.saved{background:#fdf3e3;border-color:#f0cf9c;color:#a76a1c;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:var(--brand-soft);display:block;line-height:1;margin-bottom:.5rem;
+}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--brand-2);font-size:1.3rem;line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem;}
+.faq-item.open .faq-a{padding-bottom:1.1rem;}
+.faq-a p{font-size:.94rem;margin:0;}
+
+/* testimonial */
+.quote{
+  background:var(--card);border-left:4px solid var(--brand-2);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+}
+.quote p{font-style:normal;color:#374642;}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--muted);font-weight:600;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#17453f);color:#fff;border-radius:26px;
+  padding:clamp(2rem,5vw,3.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#cfe5e2;}
+.cta-band .btn-ghost{background:#fff;color:var(--brand);border-color:#fff;}
+.cta-stats{display:flex;gap:1.6rem;flex-wrap:wrap;}
+.cta-stats strong{display:block;font-size:1.6rem;}
+.cta-stats span{font-size:.82rem;color:#bfdcd8;}
+
+/* footer */
+.site-footer{background:#10201e;color:#c2d4d1;padding:3rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer .logo{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa6a2;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#10201e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,32,30,.55);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.6rem;}
+.modal-close{
+  float:right;border:0;background:var(--bg);border-radius:50%;width:32px;height:32px;font-size:1rem;color:var(--muted);
+}
+.modal form{display:grid;gap:.8rem;margin-top:1rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-family:inherit;font-size:.95rem;
+  background:var(--bg);color:var(--ink);
+}
+.modal textarea{min-height:90px;resize:vertical;}
+
+/* back to top */
+.back-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 5vw 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .site-nav a{display:block;padding:.7rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-bar{border-radius:16px;flex-direction:column;box-shadow:none;border:0;padding:0;background:transparent;gap:.6rem;}
+  .search-bar input{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:.7rem .9rem;}
+  .search-bar button{border-radius:12px;padding:.7rem;}
+  .hero-badge{position:static;margin-top:1rem;box-shadow:none;border:1px solid var(--line);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="日久综合首页">
+      <span class="logo-mark" aria-hidden="true">日久</span>
+      日久综合
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services" class="nav-link">综合服务</a></li>
+        <li><a href="#cases" class="nav-link">案例场景</a></li>
+        <li><a href="#news" class="nav-link">资讯解析</a></li>
+        <li><a href="#process" class="nav-link">服务流程</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">预约服务</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>日久综合，让日常生活的每一件小事都有<span>专业解法</span></h1>
+        <p class="lead">日久综合是一个面向城市家庭与社区的综合生活服务平台。从居家维修、日用采购，到保洁收纳、上门代跑，我们用标准化流程与长期口碑，把琐碎事务收拢成一份清晰、可追溯的生活方案。</p>
+        <div class="search-bar" role="search">
+          <input type="search" id="heroSearch" placeholder="搜索服务，如：空调清洗、水电维修、收纳整理" aria-label="搜索日久综合服务">
+          <button type="button" id="heroSearchBtn">查找服务</button>
+        </div>
+        <p class="search-hint" id="searchHint" aria-live="polite"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看服务目录</a>
+          <a class="btn btn-ghost" href="#contact">预约上门</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>综合服务深耕经验</span></div>
+          <div><strong>38 座</strong><span>覆盖城市与社区</span></div>
+          <div><strong>96.4%</strong><span>服务复购与推荐率</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=80" alt="日久综合服务人员在明亮客厅中整理居家用品与工具" width="900" height="620" loading="eager">
+        </figure>
+        <div class="hero-badge"><i></i>2026 年 12 月服务排期已开放</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Comprehensive Services</span>
+        <h2>日久综合服务目录</h2>
+        <p>把分散在多个渠道的日常需求归拢到一处，是日久综合最核心的价值。下面的服务按使用频率与难度分成四类，每一项都配有明确的响应时长、价格区间与验收标准。</p>
+      </div>
+
+      <div class="filter-row" id="filterRow" role="group" aria-label="服务分类筛选">
+        <button class="chip active" data-cat="all">全部服务</button>
+        <button class="chip" data-cat="repair">居家维修</button>
+        <button class="chip" data-cat="clean">保洁清洗</button>
+        <button class="chip" data-cat="buy">日用采购</button>
+        <button class="chip" data-cat="care">社区照护</button>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card service-card" data-cat="repair">
+          <figure><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=700&q=80" alt="日久综合水电维修师傅检查厨房水管接口" width="700" height="394" loading="lazy"></figure>
+          <span class="tag">高频</span>
+          <h3>水电与灯具维修</h3>
+          <p>跳闸、漏水、龙头松动、灯具更换等常见问题，日均 2 小时内响应，夜间应急通道同步开放。</p>
+          <div class="service-meta"><span>响应 ≤2 小时</span><span class="price">68 元起</span></div>
+        </article>
+        <article class="card service-card" data-cat="repair">
+          <figure><img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=80" alt="日久综合家具组装与墙面修补现场工具摆放整齐" width="700" height="394" loading="lazy"></figure>
+          <span class="tag">安装</span>
+          <h3>家具组装与墙面修补</h3>
+          <p>柜体安装、门锁调整、墙面钉孔补平与局部翻新，完工后统一清洁，避免二次整理负担。</p>
+          <div class="service-meta"><span>当日可约</span><span class="price">98 元起</span></div>
+        </article>
+        <article class="card service-card" data-cat="clean">
+          <figure><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=80" alt="日久综合保洁人员使用专业设备清洗客厅地面" width="700" height="394" loading="lazy"></figure>
+          <span class="tag">旺季</span>
+          <h3>深度保洁与开荒</h3>
+          <p>新居开荒、换季深洁、厨房油污与卫生间水垢专项处理，采用分区作业单，逐项确认后再离场。</p>
+          <div class="service-meta"><span>按面积计价</span><span class="price">6 元/㎡起</span></div>
+        </article>
+        <article class="card service-card" data-cat="clean">
+          <figure><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=700&q=80" alt="日久综合空调清洗服务展示拆洗后的滤网" width="700" height="394" loading="lazy"></figure>
+          <span class="tag">除菌</span>
+          <h3>空调与家电清洗</h3>
+          <p>挂机、柜机、油烟机与洗衣机深度拆洗，提供滤网前后对比记录，换季前预约可优先排期。</p>
+          <div class="service-meta"><span>含检测</span><span class="price">120 元起</span></div>
+        </article>
+        <article class="card service-card" data-cat="buy">
+          <figure><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80" alt="日久综合日用采购清单中的米面粮油与清洁用品" width="700" height="394" loading="lazy"></figure>
+          <span class="tag">代办</span>
+          <h3>日用采购与代送</h3>
+          <p>米面粮油、清洁耗材、母婴与宠物用品按清单代采代送，支持比价留痕，签收后可核对明细。</p>
+          <div class="service-meta"><span>半日达</span><span class="price">配送 15 元起</span></div>
+        </article>
+        <article class="card service-card" data-cat="care">
+          <figure><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=80" alt="日久综合社区服务人员在小区协助老人搬运生活物资" width="700" height="394" loading="lazy"></figure>
+          <span class="tag">邻里</span>
+          <h3>社区照护与代办</h3>
+          <p>代收快递、陪诊取药、适老化小改造与季节性走访，服务记录同步家属，减少异地照护的焦虑。</p>
+          <div class="service-meta"><span>需实名预约</span><span class="price">按次议价</span></div>
+        </article>
+      </div>
+      <p class="search-hint" id="filterHint" aria-live="polite" style="margin-top:1rem;"></p>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="section" id="cases" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Real Scenarios</span>
+        <h2>日久综合的典型服务场景</h2>
+        <p>综合服务的难点不在单项能力，而在多项需求同时出现时的调度与衔接。以下三个场景来自长期回访数据中占比最高的家庭类型，也是我们持续优化流程的起点。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">双职工家庭</span>
+          <h3>周末集中处理型</h3>
+          <p>工作日无力盯细节，周末希望一次解决。日久综合将同类需求打包为一个时段：先做水电与五金检修，再进入深度保洁，最后由采购员补齐耗材。一次上门完成三件事，避免反复约时间、反复腾挪空间，也减少了临时加价带来的心理负担。</p>
+        </article>
+        <article class="card">
+          <span class="tag">有老人同住</span>
+          <h3>安全自查优先型</h3>
+          <p>针对有老人同住的家庭，日久综合会把浴室防滑、插座老化、夜间照明、门槛高度列为优先项，再根据预算给出可执行的改造清单。每一处调整都留下照片与说明，便于家属远程了解家里的真实状况。</p>
+        </article>
+        <article class="card">
+          <span class="tag">新居入住</span>
+          <h3>开荒与设备调试型</h3>
+          <p>新居开荒之后，往往还有空调、净水、地暖等设备的首次调试。日久综合把这些工序排成顺序表：先清尘、后调试、再复洁，避免设备安装过程中产生的粉尘再次污染已清洁的台面与地面。</p>
+        </article>
+        <article class="card">
+          <span class="tag">租房托管</span>
+          <h3>周期巡检型</h3>
+          <p>房东与租客之间最怕小事拖成纠纷。日久综合提供每季度一次的巡检记录，覆盖水电读数、渗漏隐患、家电运行与卫生状况，形成一份可共享的中性记录，让双方沟通有据可依。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Insights &amp; Updates</span>
+        <h2>日久综合资讯与生活解析</h2>
+        <p>综合服务相关的判断，往往藏在季节性变化与细节里。这里定期更新服务侧观察与实用性解析，帮助你在选择服务之前先看清楚需求本身。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item">
+          <div class="meta"><span>2026 年 12 月 1 日</span><span>·</span><span>居家维修</span></div>
+          <h3>冬季用水设施排查：三个容易被忽略的隐患点</h3>
+          <p>低温时段最常出现的报修是阳台水管冻裂与厨房下水返味。日久综合在今年的冬季巡检中把户外水嘴保温、地漏存水弯补水与热水器排气管固定列为三项必查内容，其中地漏补水最容易被忽略——长期不用的次卫地漏，存水弯干涸后会直接连通下水气体，简单补水即可解决大部分异味投诉。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="36">赞 <span class="num">36</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-title="冬季用水设施排查：三个容易被忽略的隐患点">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="meta"><span>2026 年 11 月 20 日</span><span>·</span><span>保洁清洗</span></div>
+          <h3>净化器与空调滤网，到底多久清一次才合理</h3>
+          <p>滤网清理频率并不取决于日历，而取决于使用强度与周边环境。临街、养宠、有吸烟者的家庭，通常建议空调滤网每 4 至 6 周清理一次，净化器滤芯则按累计运行时长判断。日久综合在上门清洗时会一并读取设备运行数据，给出具体的下一次清洗时间，而不是笼统地说"三个月一次"。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="27">赞 <span class="num">27</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-title="净化器与空调滤网，到底多久清一次才合理">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="meta"><span>2026 年 11 月 8 日</span><span>·</span><span>日用采购</span></div>
+          <h3>家庭耗材清单怎么列，才不至于反复补货</h3>
+          <p>反复补货的根源在于清单只记录"要买什么"，却没有记录"用了多久"。日久综合的采购员在代采服务中会同步记录单件耗材的消耗周期，例如一卷抽纸、一罐清洁剂、一包洗衣凝珠的实际使用天数，两到三个周期之后，家庭就能得到一份贴合自身节奏的补货日历，采购频次可下降明显。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="19">赞 <span class="num">19</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-title="家庭耗材清单怎么列，才不至于反复补货">复制链接</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="meta"><span>2026 年 10 月 26 日</span><span>·</span><span>社区照护</span></div>
+          <h3>陪诊与代办类服务的评价标准，应该看什么</h3>
+          <p>陪诊类服务的质量往往难以用价格衡量。日久综合在内部评估中采用三项硬指标：是否提前确认就诊科室与候诊楼层、是否完整记录医嘱要点、是否在服务结束后 24 小时内回传结果。真正让人安心的，不是跑腿速度，而是交接环节是否清楚、是否留下可追溯的文字记录。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" data-count="41">赞 <span class="num">41</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn" data-title="陪诊与代办类服务的评价标准，应该看什么">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process" style="background:#ffffff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2>日久综合的四步服务流程</h2>
+        <p>流程之所以固定，是为了让每一次上门都具备可比较的质量。无论体量大小，日久综合都坚持同一套顺序，并保留关键节点的记录。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求描述</h3>
+          <p>通过线上表单或电话说明问题，包括房间类型、现象发生时间与已有处理。描述越具体，首次上门带齐工具与配件的概率就越高。</p>
+        </div>
+        <div class="step">
+          <h3>方案与报价</h3>
+          <p>服务人员先判断是否属于可远程解决的小问题，需要上门时给出分项报价。费用构成列明，不设模糊的"材料费另计"。</p>
+        </div>
+        <div class="step">
+          <h3>上门执行</h3>
+          <p>按约定时段到达，入场前铺设防护，作业中保留问题部位的前后照片。涉及拆改的环节会先确认再动手。</p>
+        </div>
+        <div class="step">
+          <h3>验收与回访</h3>
+          <p>双方现场核对清单，确认无误后签收。三天内进行回访，若出现复发问题，在原服务范围内优先安排复查。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:2.2rem;">
+        <div class="quote">
+          <p>“家里一次约了三项服务：修龙头、清空调、补墙面。最让我满意的是师傅进门先把工作区分出来，走的时候地上比来的时候更干净。后来换季我就直接把清单交给日久综合，省了对着手机一个个比价的时间。”</p>
+          <cite>—— 杭州 · 林女士 · 双职工家庭</cite>
+        </div>
+        <div class="quote">
+          <p>“父母在老家，我在外地。最担心的是他们身体报喜不报忧。日久综合的季度巡检会拍浴室和插座的照片给我看，有一次恰好发现阳台地漏积水，提前处理掉了。这种细水长流的照看，比一次性的大服务更让人踏实。”</p>
+          <cite>—— 成都 · 周先生 · 异地照护</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于日久综合的常见问题</h2>
+        <p>以下问题来自服务热线与在线咨询中出现频率最高的部分，集中整理便于快速判断。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日久综合可以一次预约多项服务吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。系统支持在同一时段内组合维修、保洁、采购等不同类型的需求，调度时会按作业先后排序，避免粉尘与清洗互相干扰。组合预约通常比分别预约节省一次上门等待时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">费用会不会在上门后临时增加？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>报价确认后再执行。若现场发现与描述不符、需要额外工序，服务人员会先说明原因与增量费用，经你确认后才继续。未经确认的增量项目不会计入账单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">服务完成后出现同样的问题怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>维修类服务在公示的质保期内如出现同一部位、同一现象的问题，可申请免费复查与返修。回访记录与现场照片是判定依据，也是我们改进流程的素材。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区照护类服务如何保障双方安全？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>此类服务采用实名预约与双人核验，服务过程留痕，结束后向指定家属回传简要记录。如涉及用药、就医等专业事项，日久综合仅提供陪同与记录，不做任何医疗判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">哪些城市目前可以预约日久综合？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>截至 2026 年 12 月，日久综合已在 38 座城市开通常规服务，核心城市支持半日达与夜间应急通道。部分周边城市以周期上门为主，具体排期可在预约页面按所在区域查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把清单交给日久综合，把时间留给自己</h2>
+          <p>无论是单次维修还是一项常年委托，都可以先从一次简单的沟通开始。告诉我们家里正在发生什么，日久综合会给出一个清楚、可执行的安排。</p>
+          <div class="hero-actions">
+            <button class="btn btn-ghost" id="openPostModal">提交服务需求</button>
+            <button class="btn btn-primary" id="openReportModal" style="background:#fff;color:var(--brand);">反馈与建议</button>
+          </div>
+        </div>
+        <div class="cta-stats">
+          <div><strong>96.4%</strong><span>复购与推荐率</span></div>
+          <div><strong>≤2h</strong><span>常规响应时长</span></div>
+          <div><strong>38</strong><span>已开通城市</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">日久</span>日久综合</a>
+        <p style="color:#9db4b0;margin-top:1rem;font-size:.9rem;">日久综合专注城市家庭与社区的综合生活服务，以标准化流程、透明报价与可追溯记录，处理日常生活里的琐碎事务。</p>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#services">居家维修</a></li>
+          <li><a href="#services">深度保洁</a></li>
+          <li><a href="#services">日用采购</a></li>
+          <li><a href="#services">社区照护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#cases">服务场景</a></li>
+          <li><a href="#news">资讯解析</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系渠道</h4>
+        <ul>
+          <li><a href="#contact">预约上门</a></li>
+          <li><a href="#contact">提交需求</a></li>
+          <li><a href="#contact">反馈建议</a></li>
+          <li>服务时间 08:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日久综合 · 综合生活服务平台</span>
+      <span>用心处理每一件日常小事</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="postModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="postTitle">
+    <button class="modal-close" data-close="postModal" aria-label="关闭">✕</button>
+    <h3 id="postTitle">提交服务需求</h3>
+    <p>填写简单信息，日久综合的服务顾问会在一个工作时段内与你联系并确认方案。</p>
+    <form id="postForm">
+      <label>所在城市<input type="text" name="city" placeholder="如：杭州" required></label>
+      <label>需求描述<textarea name="desc" placeholder="请说明遇到的问题或希望安排的服务" required></textarea></label>
+      <label>联系方式<input type="text" name="contact" placeholder="手机或邮箱" required></label>
+      <button class="btn btn-primary" type="submit">提交需求</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="modal-close" data-close="reportModal" aria-label="关闭">✕</button>
+    <h3 id="reportTitle">反馈与建议</h3>
+    <p>你的反馈会直接进入日久综合的服务改进流程，我们会认真对待每一条意见。</p>
+    <form id="reportForm">
+      <label>反馈类型<input type="text" name="type" placeholder="如：服务态度、报价说明、预约体验" required></label>
+      <label>详细说明<textarea name="detail" placeholder="请描述具体情形，便于我们核查" required></textarea></label>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* nav active on scroll */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', function(){
+    syncNav();
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* hero search */
+  var heroSearch = document.getElementById('heroSearch');
+  var heroSearchBtn = document.getElementById('heroSearchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var keywords = ['空调','清洗','水电','维修','保洁','采购','收纳','照护','陪诊','家电','家具','墙面'];
+  function doSearch(){
+    var v = heroSearch.value.trim();
+    if(!v){
+      searchHint.textContent = '请输入想查找的服务名称或问题。';
+      return;
+    }
+    var hit = keywords.filter(function(k){ return v.indexOf(k) > -1 || k.indexOf(v) > -1; });
+    if(hit.length){
+      searchHint.textContent = '已为「' + v + '」找到相关服务：' + hit.join('、') + '，正在为你定位。';
+      document.getElementById('services').scrollIntoView({behavior:'smooth'});
+    } else {
+      searchHint.textContent = '暂未直接匹配「' + v + '」，可提交需求由服务顾问协助安排。';
+    }
+  }
+  heroSearchBtn.addEventListener('click', doSearch);
+  heroSearch.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  /* service filter */
+  var filterRow = document.getElementById('filterRow');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .service-card'));
+  var filterHint = document.getElementById('filterHint');
+  filterRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterRow.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var cat = btn.dataset.cat;
+    var shown = 0;
+    cards.forEach(function(card){
+      var show = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterHint.textContent = '当前显示 ' + shown + ' 项服务。';
+  });
+
+  /* like / save / copy */
+  document.getElementById('newsList').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = base;
+      } else {
+        likeBtn.classList.add('liked');
+        numEl.textContent = base + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏，可在个人列表查看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = location.origin + location.pathname + '#news';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); toast('链接已复制'); } catch(err){ toast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ accordion */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      it.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+      var a = item.querySelector('.faq-a');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    }
+  });
+
+  /* modals */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    m.setAttribute('aria-hidden','false');
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    m.classList.remove('show');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openPostModal').addEventListener('click', function(){ openModal('postModal'); });
+  document.getElementById('openReportModal').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(mask.id); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+  document.getElementById('postForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('postModal');
+    this.reset();
+    toast('需求已提交，服务顾问将尽快与你联系');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    this.reset();
+    toast('感谢反馈，我们已记录并安排核查');
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  syncNav();
+})();
+</script>
+</body>
+</html>
